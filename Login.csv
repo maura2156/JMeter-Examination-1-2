@@ -1,0 +1,7 @@
+FirstName,LastName,Email,Password,CountryID,StateID,City,Address1,ZipCode,PhoneNumber
+JMPT,User1,jmptU1@gmail.com,123123123,242,1875,Ha Noi,123 HN,111111,(84) 123-6789
+JMPT,User2,jmptU2@gmail.com,123123123,242,1875,Ha Noi,123 HN,111111,(84) 123-6789
+JMPT,User3,jmptU3@gmail.com,123123123,242,1875,Ha Noi,123 HN,111111,(84) 123-6789
+JMPT,User4,jmptU4@gmail.com,123123123,242,1875,Ha Noi,123 HN,111111,(84) 123-6789
+JMPT,User5,jmptU5@gmail.com,123123123,242,1875,Ha Noi,123 HN,111111,(84) 123-6789
+,,,,,,,,,
